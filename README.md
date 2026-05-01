@@ -190,6 +190,7 @@ Each test file targets a specific layer of the application. The table below list
 **Components under test:** `HabitForm`, `HabitCard`, `HabitList` (rendered individually or composed, with `localStorage` shimmed)
 
 **Purpose:** Verify that the habit management UI behaves correctly in isolation from routing and the dashboard page. Tests cover the full create–edit–delete–complete lifecycle at the component level.
+
 ---
 
 ### `tests/e2e/app.spec.ts`
